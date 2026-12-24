@@ -11,3 +11,4 @@ frontend/.vite/
 .DS_Store
 Thumbs.db
 .vscode/
+data/*.zip
